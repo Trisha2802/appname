@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "pdfjs-dist": "^5.4.54",
+    "react-pageflip": "^2.0.3",
+    "react-pdf": "^10.0.1",
+    "screenfull": "^6.0.2"
+  }
+}
